@@ -1,84 +1,124 @@
 # Маршруты по ролям
 
-Сначала — четыре вводных материала. Дальше у каждой роли свой порядок чтения, одно задание для практики и главы для углубления.
+Начните с четырёх вводных материалов. Затем выберите свою роль и попробуйте выполнить задание на знакомом проекте.
 
 <a id="foundation"></a>
 
 ## Общая база
 
-1. [Andrej Karpathy · Deep Dive into LLMs](library/07.md#r44). Как модель порождает текст и откуда берутся факты в её ответе.
-2. [Chip Huyen · AI Engineering](library/07.md#r45). Для начала подойдут главы о поиске по собственным документам и оценке ответов приложения.
+1. [Andrej Karpathy, Deep Dive into LLMs](library/07.md#r44). Как модель порождает текст и откуда берутся факты в её ответе.
+2. [Chip Huyen, AI Engineering](library/07.md#r45). Для начала подойдут главы о поиске по собственным документам и оценке ответов приложения.
 3. [Stanford AI Index](library/01.md#r05). Данные об использовании ИИ. Смотрите, кого опрашивали и за какой год приведены цифры.
-4. [Dell’Acqua и соавторы · Navigating the Jagged Technological Frontier](library/01.md#r06). Эксперимент с консультантами показывает, почему вывод об эффективности ИИ зависит от того, какую именно задачу они решали.
+4. [Dell’Acqua и соавторы, Navigating the Jagged Technological Frontier](library/01.md#r06). Эксперимент с консультантами показывает, почему вывод об эффективности ИИ зависит от того, какую именно задачу они решали.
 
 <a id="developer"></a>
 
 ## Разработчик
 
-**Порядок чтения.** [Simon Willison о проверке кода агента](library/06.md#r39) → [Dex Horthy о работе с незнакомым репозиторием](library/06.md#r40) → [GitHub Spec Kit](library/06.md#r41) и [OpenSpec](library/06.md#r42) → [среда разработки с агентами в OpenAI](library/08.md#r51).
+**Порядок чтения**
+
+1. [Simon Willison о проверке кода агента](library/06.md#r39).
+2. [Dex Horthy о работе с незнакомым репозиторием](library/06.md#r40).
+3. [GitHub Spec Kit](library/06.md#r41) и [OpenSpec](library/06.md#r42).
+4. [среда разработки с агентами в OpenAI](library/08.md#r51).
 
 **Задача.** Воспроизведите баг падающим тестом и поручите агенту найти причину. В pull request укажите команду запуска теста, результаты до и после исправления и почему понадобилось менять именно этот участок кода.
 
-**Главы по порядку:** [07 · LLM](library/07.md) → [06 · разработка](library/06.md) → [08 · контекст](library/08.md) → [09 · проверка](library/09.md).
+**Главы по порядку:** [07. LLM](library/07.md), [06. разработка](library/06.md), [08. контекст](library/08.md), [09. проверка](library/09.md).
 
 <a id="product"></a>
 
 ## Системный аналитик, бизнес-аналитик, Product Manager
 
-**Порядок чтения.** [Fundamentals of BPM](library/05.md#r33) → [Process Mining](library/05.md#r34) → [Power and Prediction](library/04.md#r31) → [Beyond the Copilot](library/01.md#r04).
+**Порядок чтения**
+
+1. [Fundamentals of BPM](library/05.md#r33).
+2. [Process Mining](library/05.md#r34).
+3. [Power and Prediction](library/04.md#r31).
+4. [Beyond the Copilot](library/01.md#r04).
 
 **Задача.** По журналу заявок найдите самый долгий период ожидания между обращением и ответом. Сравните два способа сократить его, например отправлять заявку сразу нужному специалисту или готовить черновик ответа с ИИ. Как изменится время до ответа? Кто разберёт заявки, которым правило не подошло?
 
-**Главы по порядку:** [05 · процессы](library/05.md) → [06 · спецификации](library/06.md) → [09 · приёмка](library/09.md) → [02 · эффект](library/02.md).
+**Главы по порядку:** [05. процессы](library/05.md), [06. спецификации](library/06.md), [09. приёмка](library/09.md), [02. эффект](library/02.md).
 
 <a id="platform"></a>
 
 ## Архитектор, платформенный инженер
 
-**Порядок чтения.** [Building Effective Agents](library/07.md#r46) → [12-Factor Agents](library/07.md#r47) → [Effective Context Engineering](library/08.md#r53) → [Hindsight](library/08.md#r54) → [MCP](library/08.md#r55) и [Agent Skills](library/08.md#r56) → [OpenTelemetry GenAI](library/11.md#r73).
+**Порядок чтения**
+
+1. [Building Effective Agents](library/07.md#r46).
+2. [12-Factor Agents](library/07.md#r47).
+3. [Effective Context Engineering](library/08.md#r53).
+4. [Hindsight](library/08.md#r54).
+5. [MCP](library/08.md#r55) и [Agent Skills](library/08.md#r56).
+6. [OpenTelemetry GenAI](library/11.md#r73).
 
 **Задача.** Нарисуйте путь запроса к внутреннему регламенту. Где проверяется право сотрудника читать документ? Какую версию регламента получит модель? Покажите ветку с тайм-аутом. По трассировке должно быть видно, сколько стоили попытки, какая модель отвечала и почему запрос передали человеку.
 
-**Главы по порядку:** [07 · агенты](library/07.md) → [08 · данные и память](library/08.md) → [10 · доступ](library/10.md) → [11 · эксплуатация](library/11.md) → [09 · evals](library/09.md).
+**Главы по порядку:** [07. агенты](library/07.md), [08. данные и память](library/08.md), [10. доступ](library/10.md), [11. эксплуатация](library/11.md), [09. evals](library/09.md).
 
 <a id="quality"></a>
 
 ## QA, специалист по качеству
 
-**Порядок чтения.** [Demystifying Evals for AI Agents](library/09.md#r60) → [AI Evals FAQ](library/09.md#r61) → [SWE-bench](library/09.md#r63) → [Your AI Product Needs Evals](library/09.md#r62).
+**Порядок чтения**
+
+1. [Demystifying Evals for AI Agents](library/09.md#r60).
+2. [AI Evals FAQ](library/09.md#r61).
+3. [SWE-bench](library/09.md#r63).
+4. [Your AI Product Needs Evals](library/09.md#r62).
 
 **Задача.** Подберите три обращения к помощнику: обычное, неоднозначное и с недостающими данными. До запуска опишите допустимые ответы. Два рецензента независимо оценивают одни и те же результаты. Если оценки расходятся, уточните, что каждый счёл ошибкой. Сохраните примеры и критерии для проверки следующей версии. [Карточка проверки](practice/evals.md)
 
-**Главы по порядку:** [09 · evals](library/09.md) → [06 · процесс разработки](library/06.md) → [10 · риск](library/10.md).
+**Главы по порядку:** [09. evals](library/09.md), [06. процесс разработки](library/06.md), [10. риск](library/10.md).
 
 <a id="risk"></a>
 
 ## ИБ, аудит и управление рисками
 
-**Порядок чтения.** [NIST AI RMF](library/10.md#r65) → [ISO/IEC 42001](library/10.md#r67) → [OWASP GenAI Security](library/10.md#r69) → [MITRE ATLAS](library/10.md#r70).
+**Порядок чтения**
+
+1. [NIST AI RMF](library/10.md#r65).
+2. [ISO/IEC 42001](library/10.md#r67).
+3. [OWASP GenAI Security](library/10.md#r69).
+4. [MITRE ATLAS](library/10.md#r70).
 
 **Задача.** Перечислите документы и действия, доступные помощнику. На учебном документе проверьте запрос от сотрудника без права чтения. Найдите место отказа и соответствующую запись в журнале. Укажите, кто отвечает за источник данных и кто может отключить интеграцию.
 
-**Главы по порядку:** [10 · риски](library/10.md) → [08 · инструменты и контекст](library/08.md) → [09 · проверка](library/09.md) → [11 · наблюдаемость](library/11.md).
+**Главы по порядку:** [10. риски](library/10.md), [08. инструменты и контекст](library/08.md), [09. проверка](library/09.md), [11. наблюдаемость](library/11.md).
 
 <a id="lead"></a>
 
 ## Тимлид, Engineering Manager
 
-**Порядок чтения.** [DORA 2025](library/01.md#r03) → [Writing Code vs. Shipping Code](library/01.md#r02) → [эксперименты METR](library/01.md#r07) → [Team Topologies](library/04.md#r30) → [The Principles of Product Development Flow](library/05.md#r35).
+**Порядок чтения**
+
+1. [DORA 2025](library/01.md#r03).
+2. [Writing Code vs. Shipping Code](library/01.md#r02).
+3. [эксперименты METR](library/01.md#r07).
+4. [Team Topologies](library/04.md#r30).
+5. [The Principles of Product Development Flow](library/05.md#r35).
 
 **Задача.** На изменениях одного типа замерьте время написания кода, ожидания ревью, исправлений и выпуска. Если код стали писать быстрее, а выпускать с прежней скоростью, проверьте, где выросла очередь. Обсудите с ревьюерами одно изменение в работе и повторите замер. Вместе со сроком поставки сравните долю возвратов.
 
-**Главы по порядку:** [01 · исследования](library/01.md) → [02 · метрики](library/02.md) → [05 · поток](library/05.md) → [06 · разработка](library/06.md) → [12 · команды](library/12.md).
+**Главы по порядку:** [01. исследования](library/01.md), [02. метрики](library/02.md), [05. поток](library/05.md), [06. разработка](library/06.md), [12. команды](library/12.md).
 
 <a id="cto"></a>
 
 ## CTO, руководитель внедрения
 
-**Порядок чтения.** [The Enterprise AI Playbook](library/01.md#r01) → [оценка эффекта AI Interventions](library/02.md#r11) → [Futures Toolkit](library/03.md#r20) → [Competing in the Age of AI](library/04.md#r28) → [Superforecasting](library/03.md#r21) → [How to Measure Anything](library/02.md#r16).
+**Порядок чтения**
+
+1. [The Enterprise AI Playbook](library/01.md#r01).
+2. [оценка эффекта AI Interventions](library/02.md#r11).
+3. [Futures Toolkit](library/03.md#r20).
+4. [Competing in the Age of AI](library/04.md#r28).
+5. [Superforecasting](library/03.md#r21).
+6. [How to Measure Anything](library/02.md#r16).
 
 **Задача.** Для процесса с известным объёмом работ оцените три варианта: оставить всё как есть, изменить правила обработки, запустить пилот с ИИ. Укажите затраты и условия, при которых поменяется ваш выбор. Если в расчёт входят сэкономленные часы, выясните у владельца процесса, на какую работу их можно потратить. [Записка о решении](practice/decision.md)
 
-**Главы по порядку:** [01 · доказательства](library/01.md) → [02 · экономика](library/02.md) → [03 · прогноз](library/03.md) → [04 · портфель](library/04.md) → [05 · процессы](library/05.md) → [10 · риск](library/10.md) → [12 · организация](library/12.md).
+**Главы по порядку:** [01. доказательства](library/01.md), [02. экономика](library/02.md), [03. прогноз](library/03.md), [04. портфель](library/04.md), [05. процессы](library/05.md), [10. риск](library/10.md), [12. организация](library/12.md).
 
-[На главную](README.md) · [Весь каталог](library/README.md) · [Программа на 12 недель](ROADMAP.md)
+[На главную](README.md), [Весь каталог](library/README.md), [Программа на 12 недель](ROADMAP.md)

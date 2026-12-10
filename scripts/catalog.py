@@ -11,7 +11,7 @@ LIBRARY = ROOT / "library"
 INDEX = LIBRARY / "README.md"
 LINK = re.compile(r"\[([^\]\n]+)\]\(([^)\s]+)\)")
 ANCHOR = re.compile(r'<a id="([^"]+)"></a>')
-CARD = re.compile(r"\*\*(\d+) · (P[01]) · ([^*]+)\*\* (.+)")
+CARD = re.compile(r"\*\*(\d+)\.\*\* (.+) \*\((P[01]), ([^*]+)\)\*")
 
 
 def build_index():
@@ -28,10 +28,9 @@ def build_index():
             match = CARD.fullmatch(line)
             if not match:
                 raise ValueError(f"{path.name}: неверный формат карточки\n{line}")
-            number, priority, kind, description = match.groups()
-            label, separator, _ = description.partition(" — ")
+            number, label, priority, kind = match.groups()
             titles = LINK.findall(label)
-            if not separator or not titles or not all(url.startswith("https://") for _, url in titles):
+            if not titles or not all(url.startswith("https://") for _, url in titles):
                 raise ValueError(f"{path.name}: проверьте название и ссылку карточки {number}")
             anchor = f'<a id="r{number}"></a>'
             if int(number) in seen or f"{anchor}\n\n{line}" not in body or body.count(anchor) != 1:
@@ -48,8 +47,8 @@ def build_index():
     lines = [
         "# Каталог материалов",
         "",
-        f"Всего материалов — {len(entries)}. В основной программе (P0) — {required}, "
-        f"для дополнительного чтения (P1) — {len(entries) - required}.",
+        f"Всего материалов: {len(entries)}. Для основной программы (P0) отобрано {required}, "
+        f"для дополнительного чтения (P1) ещё {len(entries) - required}.",
         "",
         "| Тема | Материалов |",
         "| --- | ---: |",
@@ -67,8 +66,8 @@ def build_index():
         lines.append(f"| [{names}]({filename}#r{number}) | {number} | {priority} | {kind} |")
     lines += [
         "",
-        "[На главную](../README.md) · [Маршруты по ролям](../ROLES.md) · "
-        "[Дорожная карта](../ROADMAP.md) · [Источники для мониторинга](monitoring.md)",
+        "[На главную](../README.md), [маршруты по ролям](../ROLES.md), "
+        "[дорожная карта](../ROADMAP.md), [источники для мониторинга](monitoring.md)",
     ]
     return "\n".join(lines) + "\n"
 
