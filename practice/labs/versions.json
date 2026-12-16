@@ -14,5 +14,25 @@
     "harness_commit": "d0a1b8d71487d69d9a2d1ee977fe66773b3b2691",
     "task_version": "1.0",
     "grader_version": "1.0"
+  },
+  "series": {
+    "tag": "v0.3.0",
+    "app_commit": "598d213980583bc3ff93bf649963cae0b0731780",
+    "archive_sha256": "81e183293fec32e4c49b6e1a98036e271a1487c0b59bb10e84e3f0f7064b6c7f",
+    "harness_commit": "810f25e8f67b4e7178621212cb27592d3641f500",
+    "versions": {
+      "D01": {
+        "version": "1.0",
+        "grader_version": "1.0"
+      },
+      "R01": {
+        "version": "1.0",
+        "grader_version": "1.0"
+      },
+      "B01": {
+        "version": "1.0",
+        "grader_version": "1.0"
+      }
+    }
   }
 }

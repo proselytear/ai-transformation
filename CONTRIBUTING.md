@@ -10,6 +10,7 @@
 
 - [Проверка фильтра](practice/labs/filter/README.md) требует JDK 21. Запустите `python3 scripts/check_labs.py`.
 - [Ревью патча](practice/labs/first-patch/README.md) требует Docker. Запустите `python3 scripts/check_patch.py`. Модель в этой проверке не вызывается.
+- [Серия экспериментов](practice/labs/series/README.md) требует Docker. Команда `python3 scripts/check_series.py` проверяет 12 решений, доработку и план вызовов CLI без обращения к модели.
 
 ## Как изменить каталог
 
