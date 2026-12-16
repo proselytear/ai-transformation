@@ -6,11 +6,14 @@
 
 ## Как изменить практикум
 
-В [описании трёх проектов](docs/implementation.md) указано, куда отправить исправление. Для обоих занятий нужны Git, Make, Python 3.9 или новее и доступ к сети.
+В [описании трёх проектов](docs/implementation.md) указано, куда отправить исправление. Для проверки занятий нужны Git, Make, Python 3.9 или новее и доступ к сети. Первое занятие требует JDK 21, остальные три требуют Docker. Ни одна из команд проверки не вызывает модель.
 
-- [Проверка фильтра](practice/labs/filter/README.md) требует JDK 21. Запустите `python3 scripts/check_labs.py`.
-- [Ревью патча](practice/labs/first-patch/README.md) требует Docker. Запустите `python3 scripts/check_patch.py`. Модель в этой проверке не вызывается.
-- [Серия экспериментов](practice/labs/series/README.md) требует Docker. Команда `python3 scripts/check_series.py` проверяет 12 решений, доработку и план вызовов CLI без обращения к модели.
+| Занятие | Команда из корня репозитория |
+| --- | --- |
+| [Проверка фильтра](practice/labs/filter/README.md) | `python3 scripts/check_labs.py` |
+| [Ревью патча](practice/labs/first-patch/README.md) | `python3 scripts/check_patch.py` |
+| [Серия экспериментов](practice/labs/series/README.md) | `python3 scripts/check_series.py` |
+| [Исправление после отказа](practice/labs/repair/README.md) | `python3 scripts/check_repair.py` |
 
 ## Как изменить каталог
 

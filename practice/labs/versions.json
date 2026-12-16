@@ -34,5 +34,11 @@
         "grader_version": "1.0"
       }
     }
+  },
+  "repair": {
+    "tag": "v0.4.0",
+    "app_commit": "7c457d057b647ebfd56d86c6283e6bbc4c1bc3c0",
+    "archive_sha256": "8f59dcf7be2444bf9b0279b015bdcc8d1c0dad817113117d445b908aadbe7043",
+    "harness_commit": "375136b73efda0ed64c92b23c0d6e341167faf58"
   }
 }
