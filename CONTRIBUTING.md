@@ -6,7 +6,10 @@
 
 ## Как изменить практикум
 
-Для [упражнения F01](practice/labs/filter/README.md) исходная версия приложения и проверки хранятся отдельно. В [описании трёх проектов](docs/implementation.md) указано, куда отправить исправление. После правок инструкции запустите `python3 scripts/check_labs.py`. Понадобятся Git, Make, Python 3.9 или новее, JDK 21 и доступ к сети.
+В [описании трёх проектов](docs/implementation.md) указано, куда отправить исправление. Для обоих занятий нужны Git, Make, Python 3.9 или новее и доступ к сети.
+
+- [Проверка фильтра](practice/labs/filter/README.md) требует JDK 21. Запустите `python3 scripts/check_labs.py`.
+- [Ревью патча](practice/labs/first-patch/README.md) требует Docker. Запустите `python3 scripts/check_patch.py`. Модель в этой проверке не вызывается.
 
 ## Как изменить каталог
 
